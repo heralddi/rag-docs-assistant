@@ -1,7 +1,5 @@
 # rag-docs-assistant
 
-[![CI](https://github.com/heralddi/rag-docs-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/heralddi/rag-docs-assistant/actions/workflows/ci.yml)
-
 A question-answering tool for API documentation. Given a question, it finds the documentation section that answers it and, by default, quotes that section verbatim, cited as `[file § heading]`. An optional generative mode synthesizes a cited answer from the retrieved sections instead. Retrieval uses sentence embeddings with cosine search, with TF-IDF and BM25 baselines for comparison, and all three backends are measured on a 30-question retrieval benchmark.
 
 I write API documentation for a living. This project is the other side of that work: if docs are structured well, a small retrieval system should be able to find the right section for a real question. The corpus here is an original, fictional "Meridian Billing API" documentation set I wrote for this repo, so it doubles as a writing sample.
